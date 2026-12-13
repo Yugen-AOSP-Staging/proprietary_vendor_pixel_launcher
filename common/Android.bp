@@ -26,7 +26,6 @@ android_app_import {
     apk: "proprietary/system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk",
     overrides: [
         "Launcher3",
-        "Launcher3QuickStep",
         "TrebuchetQuickStep",
     ],
     preprocessed: true,
@@ -44,7 +43,6 @@ android_app_import {
     apk: "proprietary/system_ext/priv-app/NexusLauncherRelease/NexusLauncherReleaseTablet.apk",
     overrides: [
         "Launcher3",
-        "Launcher3QuickStep",
         "TrebuchetQuickStep",
         "NexusLauncherRelease",
     ],
